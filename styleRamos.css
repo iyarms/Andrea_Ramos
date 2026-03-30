@@ -7,7 +7,7 @@
 }
 
 body {
-    background: #0b1e3d; /* dark blue background */
+    background: #0b1e3d; 
     color: #f1f1f1;
     line-height: 1.6;
 }
@@ -91,7 +91,7 @@ a {
         HEADINGS
 --------------------------------*/
 .heading {
-    font-size: 2.5rem; /* bigger headings */
+    font-size: 2.5rem;
     color: #00b0ff;
     text-align: center;
     margin-bottom: 20px;
@@ -248,7 +248,7 @@ a {
 }
 
 .project-container {
-    background: #061330;             /* dark card */
+    background: #061330;  
     padding: 20px;
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.7);
@@ -256,8 +256,8 @@ a {
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    max-width: 1000px;                /* wider card */
-    margin: 0 auto;                  /* center on page */
+    max-width: 1000px;               
+    margin: 0 auto;      
     transition: 0.3s;
 }
 
@@ -269,7 +269,7 @@ a {
 
 
 .project-container img {
-    width: 50%;                       /* takes most of card width */
+    width: 50%;           
     border-radius: 15px;
     display: block;
     margin: 0 auto;
@@ -281,7 +281,7 @@ a {
 }
 
 .project-info {
-    text-align: center;               /* center the title & description */
+    text-align: center;        
 }
 
 .project-info h2.title {
@@ -320,7 +320,7 @@ a {
 }
 
 .certificate-container {
-    background: #061330;             /* dark card */
+    background: #061330;         
     padding: 10px;
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.7);
@@ -328,8 +328,8 @@ a {
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    max-width: 1000px;                /* wider card */
-    margin: 0 auto;                  /* center on page */
+    max-width: 1000px;          
+    margin: 0 auto;            
     transition: 0.3s;
 }
 
@@ -338,7 +338,7 @@ a {
     box-shadow: 0 15px 40px rgba(0,0,0,0.8);
 }
 .certificate-container img {
-   width: 50%;                       /* takes most of card width */
+   width: 50%;              
     border-radius: 15px;
     display: block;
     margin: 0 auto;
@@ -350,7 +350,7 @@ a {
 }
 
 .certificate-info {
-    text-align: center;               /* center the title & description */
+    text-align: center;   
 }
 
 .certificate-info h2.title {
@@ -542,23 +542,22 @@ a {
     }
 }
 
-/* When screen is 768px or smaller */
+
 @media screen and (max-width: 768px) {
     #menu-icon {
-        display: block; /* show hamburger */
+        display: block;
     }
 
     .header .navbar {
-        display: none; /* hide normal nav links */
+        display: none; 
     }
 
-    /* Optional: make navbar appear when active */
     .header .navbar.active {
         display: flex;
         flex-direction: column;
         gap: 15px;
         position: absolute;
-        top: 70px; /* below header */
+        top: 70px;
         left: 0;
         width: 100%;
         background: #0a1b35;
